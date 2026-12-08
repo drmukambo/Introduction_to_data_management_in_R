@@ -497,10 +497,10 @@ final_table
 
 
 #---------------------------------------------------------------------#
-# 8] INDETIFY RECORDS BREAKING THE EXPECTED PROCESS 
+# 8] IDENTIFY RECORDS BREAKING THE EXPECTED PROCESS 
 #---------------------------------------------------------------------#
 
-# Finctions (select )
+# Functions (select )
 
 #---------------------------------------------------------------------#
 # 9] EXPORT RECORDS TO RESOLVE
